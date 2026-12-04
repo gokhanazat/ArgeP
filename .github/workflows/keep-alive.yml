@@ -9,6 +9,6 @@ jobs:
     steps:
       - name: Ping
         run: |
-          curl -i -X GET "https://poelkfxcehixweytutrl.supabase.co/rest/v1/organizations?select=id&limit=1" \
+          curl -i --fail-with-body --max-time 30 --retry 5 --retry-delay 30 --retry-all-errors -X GET "https://poelkfxcehixweytutrl.supabase.co/rest/v1/organizations?select=id&limit=1" \
           -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBvZWxrZnhjZWhpeHdleXR1dHJsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ4NTQwMzAsImV4cCI6MjA5MDQzMDAzMH0.Wo_Axkp4-0meFv099XrNZSXgGq9xiHyaU9H1DoMtVaA" \
           -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBvZWxrZnhjZWhpeHdleXR1dHJsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ4NTQwMzAsImV4cCI6MjA5MDQzMDAzMH0.Wo_Axkp4-0meFv099XrNZSXgGq9xiHyaU9H1DoMtVaA"
